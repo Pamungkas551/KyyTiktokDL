@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kyy TikTok Downloader - Enterprise Grade</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <!-- Link ke file CSS terpisah -->
+</head>
+<body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <div class="app-container">
+        <main class="card main-section">
+            <div>
+                <div class="header-badge"><i class="fas fa-bolt"></i> V 1.0 STABLE</div>
+                <h1 class="hero-title">TikTok Downloader<br><span style="opacity: 0.5; font-weight: 300;">Professional Suite</span></h1>
+                <p style="color: var(--text-dim); max-width: 500px; margin-top: 10px; line-height: 1.6;">
+                    Algoritma ekstraksi video generasi terbaru. Mendukung download HD tanpa watermark, konversi audio, dan akses API server berkecepatan tinggi.
+                </p>
+            </div>
+
+            <div class="input-group">
+                <i class="fas fa-link input-icon"></i>
+                <input type="text" id="urlInput" class="input-box" placeholder="Tempel tautan TikTok di sini..." autocomplete="off">
+            </div>
+
+            <button id="btnProcess" class="btn-download">
+                <i class="fas fa-search"></i> Analisis Video
+            </button>
+
+            <div class="error-msg" id="errorMsg"></div>
+
+            <div class="loader-bar" id="loader">
+                <div class="loader-fill"></div>
+            </div>
+
+            <div id="resultArea" class="result-panel">
+                <div class="video-card-horiz">
+                    <div class="thumb-wrapper">
+                        <img id="thumbImg" src="" alt="Thumbnail">
+                        <i class="fas fa-play play-icon"></i>
+                    </div>
+                    <div class="info-col">
+                        <div class="vid-title" id="titleTxt">Judul Video</div>
+                        <span class="vid-author" id="authorTxt">@Author</span>
+                        
+                        <div class="btn-grid">
+                            <button class="btn-action btn-pri" id="btnDownloadNoWm">
+                                <i class="fas fa-download"></i> HD No Watermark
+                            </button>
+                            <button class="btn-action btn-sec" id="btnDownloadAudio">
+                                <i class="fas fa-music"></i> MP3
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="card stats-card">
+                <div class="stat-item">
+                    <span class="stat-val" id="visitorCount">1,204</span>
+                    <span class="stat-label">Online Users</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-val" style="color: var(--success);">99%</span>
+                    <span class="stat-label">Server Health</span>
+                </div>
+            </div>
+
+            <div class="card activity-widget">
+                <div class="widget-header">
+                    <span class="widget-title"><i class="fas fa-history"></i> Recent Activity</span>
+                    <div class="live-dot"></div>
+                </div>
+                <div class="log-container" id="logContainer"></div>
+            </div>
+
+            <div class="card" style="padding: 20px; display: flex; justify-content: space-around; opacity: 0.7;">
+                <i class="fab fa-android fa-2x"></i>
+                <i class="fab fa-apple fa-2x"></i>
+                <i class="fab fa-chrome fa-2x"></i>
+                <i class="fas fa-shield-alt fa-2x"></i>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
